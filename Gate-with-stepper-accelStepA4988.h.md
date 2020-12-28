@@ -1,0 +1,1 @@
+[https://photos.app.goo.gl/GfpEDQ5CT7h8S3sj8](Breadboard for stepper)
